@@ -4,4 +4,10 @@ The Gaming Room is a company that created and hosted the game Draw It Or Lose It
 
 I did a good job developing my argument as to why Linux would be the optimal program for developing and hosting the program. Going into depth about the cost of Linux, security, adaptability, and storage capabilities that can better support  the development of many applications. 
 
-I found the UML diagram the most helpful when it came to developing the code 
+I found the UML diagram the most helpful when it came to developing the code. It helped me think through how each part of the program need to interact with each other and the type of code that I would need to implement in each section. 
+
+I would want to revise my revisions a little more, are definitely more differences that could be taken into account when deciding which operating platform to use. Taking more time to go in depth about the specifics for each system and if there are any work arounds for the drawbacks that they have. 
+
+I interpreted the needs of the user based on the most limited operating system and hardware that a person could have. Working on designing the game constrains and recommendations around them to ensure that the game is still functional and fun for every user. I did this by working to reduce the strain and demand that the game would place on the users system. Compressing the files, grouping them into batches that can be downloaded/loaded separately, maintaining high security for the users data, and ensuring cross-platform play would work so everyone can play together. It's important to consider the user's need when designing as they are the ones that will be using the product and generating revenue for the company. Allowing for the game to remain running and developing while helping bring people together to have fun.
+
+I approach designing software in chunks, figuring out the base for the application that i want to develop and working out from there. Defining and fleshing out how all the parts interface and work together to create the application. In the future I would incorporate more frequent testing in how I develop my code, reducing the amount of time I will need to spend debugging the code and work to secure data more. 
